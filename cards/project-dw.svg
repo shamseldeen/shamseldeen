@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-label="Pharmacy Enterprise Data Warehouse: SAR 114M hidden loss traced to 2.6% of products. Fabric, PySpark, T-SQL, Power BI, 60M rows."><title>Pharmacy Enterprise Data Warehouse: SAR 114M hidden loss traced to 2.6% of products. Fabric, PySpark, T-SQL, Power BI, 60M rows.</title><rect x="1" y="1" width="1198" height="248" rx="20" fill="#fffdf7" stroke="#d7ddd7" stroke-width="2"/>
+<rect x="1" y="1" width="12" height="248" rx="6" fill="#176b52"/>
+<text x="50" y="62" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" letter-spacing="2" fill="#176b52">FLAGSHIP · DATA ENGINEERING</text>
+<text x="50" y="106" font-family="Georgia, 'Times New Roman', serif" font-size="36" font-weight="700" fill="#102a43">Pharmacy Enterprise Data Warehouse</text>
+<text x="50" y="148" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="20" fill="#60706a">Why is a growing 1,000-branch chain losing money?</text>
+<text x="50" y="200" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="15" fill="#60706a">Fabric · PySpark · T-SQL · Direct Lake · Power BI · 60M rows</text>
+<text x="50" y="228" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#176b52">View the repository →</text>
+<line x1="790" y1="40" x2="790" y2="210" stroke="#d7ddd7" stroke-width="2"/>
+<text x="830" y="100" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-weight="700" fill="#176b52">SAR 114M</text>
+<text x="830" y="128" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="16" fill="#60706a">hidden below-cost loss found</text>
+<text x="830" y="186" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" fill="#102a43">2.6% → 99.8%</text>
+<text x="830" y="212" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="16" fill="#60706a">of products cause almost all of it</text></svg>
